@@ -1,9 +1,3 @@
-목차
-1. APP 구성도
-2. APP 기능
-3. 개발 환경
-4. APP 디자인
-
 1. APP 구성도
 ![](https://postfiles.pstatic.net/MjAxODEyMDdfMTk5/MDAxNTQ0MTA4ODMwMjYw.CINiryZ8ZaQ7vgHyQ_m9wMzcAnC4qBQ8NZWRj8-ulEkg.15qlq0iXAGEcmG0sF-5-XMhU7GxsU8fa0wcZTPz6I5Qg.PNG.uam13/image_8791594421544104558748.png?type=w966)
 
